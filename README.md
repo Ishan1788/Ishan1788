@@ -1,28 +1,12 @@
 <!-- PROFILE-AUTO-START -->
 <div align="center">
 
-# Hi, I'm Ishan Giri 👋
-
-### Computing graduate | Building with software, AI and automation
-
-📍 Nepal · Building useful projects
-
+# Hi, I'm Ishan
 [GitHub](https://github.com/Ishan1788)
 
 </div>
 
 ---
-
-## About me
-
-- I am a Computing graduate interested in software development, practical problem-solving, AI and workflow automation.
-- I enjoy turning ideas into useful products and continuously learning new technologies.
-
-## Currently
-
-- Exploring AI and automation workflows
-- Improving my software engineering and QA skills
-- Building practical projects
 
 ## Tech stack
 
