@@ -1,8 +1,7 @@
 <!-- PROFILE-AUTO-START -->
-<div align="center">
+<div>
 
 # Hi, I'm Ishan
-[GitHub](https://github.com/Ishan1788)
 
 </div>
 
@@ -16,21 +15,9 @@
 
 **Tools:** `Git` · `GitHub` · `MySQL` · `VS Code`
 
-## Featured projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| Add a project in `profile.json` | | |
 
-## GitHub overview
 
-| Metric | Value |
-|---|---:|
-| Public repositories | 2 |
-| Stars across public repositories | 0 |
-| Followers | 5 |
-| Following | 7 |
-| Public gists | 0 |
 
 **Most-used repository languages:** `JavaScript` (1)
 
